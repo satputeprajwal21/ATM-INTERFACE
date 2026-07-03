@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-// Step 4: User Bank Account class
+
 class BankAccount {
     private double balance;
 
@@ -29,7 +29,7 @@ class BankAccount {
     }
 }
 
-// Step 1 & 2: ATM class with UI and methods
+
 class ATM {
     private BankAccount account;
 
@@ -85,7 +85,7 @@ class ATM {
     }
 }
 
-// Main class to run the ATM
+//main class
 public class ATMInterface {
     public static void main(String[] args) {
         // Step 5: Connect ATM with user account
